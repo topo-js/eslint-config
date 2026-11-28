@@ -1,0 +1,70 @@
+{
+  "name": "@topojs/eslint-config",
+  "version": "1.0.0",
+  "description": "Shared ESLint flat config: Medusa recommended or Next.js, Prettier and the TOPO house style.",
+  "license": "MIT",
+  "author": "TOPO",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/topo-js/eslint-config.git"
+  },
+  "homepage": "https://github.com/topo-js/eslint-config#readme",
+  "bugs": {
+    "url": "https://github.com/topo-js/eslint-config/issues"
+  },
+  "keywords": [
+    "eslint",
+    "eslintconfig",
+    "eslint-config",
+    "flat-config",
+    "medusa",
+    "medusa-v2",
+    "nextjs",
+    "prettier"
+  ],
+  "type": "module",
+  "exports": {
+    "./style": "./style.mjs",
+    "./medusa": "./medusa.mjs",
+    "./next": "./next.mjs"
+  },
+  "files": [
+    "*.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "test": "node test/smoke.mjs"
+  },
+  "dependencies": {
+    "@medusajs/eslint-plugin": "2.23.0",
+    "@stylistic/eslint-plugin": "^6.0.1",
+    "eslint-config-next": "16.4.6",
+    "eslint-config-prettier": "^10.1.8",
+    "eslint-plugin-check-file": "^3.3.2",
+    "eslint-plugin-import": "^2.32.0",
+    "eslint-plugin-prettier": "^5.5.7"
+  },
+  "peerDependencies": {
+    "eslint": "^9.39.4",
+    "prettier": "^3.2.5",
+    "next": ">=16"
+  },
+  "peerDependenciesMeta": {
+    "next": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "eslint": "^9.39.4",
+    "prettier": "^3.2.5",
+    "typescript": "^5.9.3",
+    "next": "16.4.6"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
