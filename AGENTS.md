@@ -1,6 +1,6 @@
 # AGENTS.md
 
-`@topojs/eslint-config`: the shared ESLint 9 flat config for TOPO projects and `@topojs` plugins, published to npm under the MIT licence.
+`@topo-js/eslint-config`: the shared ESLint 9 flat config for TOPO projects and `@topo-js` plugins, published to npm under the MIT licence.
 
 ## Commands
 

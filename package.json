@@ -1,5 +1,5 @@
 {
-  "name": "@topojs/eslint-config",
+  "name": "@topo-js/eslint-config",
   "version": "1.0.0",
   "description": "Shared ESLint flat config: Medusa recommended or Next.js, Prettier and the TOPO house style.",
   "license": "MIT",

@@ -5,7 +5,7 @@ import { ESLint } from "eslint";
 const configs = ["medusa", "next", "style"];
 
 for (const name of configs) {
-  const { default: config } = await import(`@topojs/eslint-config/${name}`);
+  const { default: config } = await import(`@topo-js/eslint-config/${name}`);
   // `style` has no TypeScript parser of its own; it is meant to be combined.
   const overrideConfig =
     name === "style" ? [{ files: ["**/*.ts"] }, ...config] : config;
