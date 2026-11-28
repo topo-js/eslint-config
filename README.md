@@ -41,7 +41,7 @@ npm version minor        # or patch / major
 git push --follow-tags   # the Release workflow publishes the tag to npm
 ```
 
-The workflow needs an `NPM_TOKEN` repository secret (an npm automation token with publish rights on `@topo-js`).
+The workflow publishes with npm [Trusted Publishing](https://docs.npmjs.com/trusted-publishers), no token: the package's settings on npmjs.com trust this repository and `release.yml`.
 
 ## License
 
