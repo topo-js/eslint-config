@@ -24,12 +24,22 @@
   ],
   "type": "module",
   "exports": {
-    "./style": "./style.mjs",
-    "./medusa": "./medusa.mjs",
-    "./next": "./next.mjs"
+    "./style": {
+      "types": "./style.d.mts",
+      "default": "./style.mjs"
+    },
+    "./medusa": {
+      "types": "./medusa.d.mts",
+      "default": "./medusa.mjs"
+    },
+    "./next": {
+      "types": "./next.d.mts",
+      "default": "./next.mjs"
+    }
   },
   "files": [
     "*.mjs",
+    "*.d.mts",
     "README.md",
     "LICENSE"
   ],
@@ -37,7 +47,7 @@
     "access": "public"
   },
   "scripts": {
-    "test": "node test/smoke.mjs"
+    "test": "node test/smoke.mjs && tsc -p test"
   },
   "dependencies": {
     "@medusajs/eslint-plugin": "^2.23.0",
