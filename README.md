@@ -6,11 +6,11 @@ Shared ESLint flat config (ESLint 9) used by every TOPO project and `@topo-js` M
 npm install --save-dev @topo-js/eslint-config eslint prettier
 ```
 
-| Export                         | Use it in               | Contents                                                                   |
-| ------------------------------ | ----------------------- | -------------------------------------------------------------------------- |
-| `@topo-js/eslint-config/medusa` | backend, Medusa plugins | `@medusajs/eslint-plugin` recommended, Prettier, house style               |
-| `@topo-js/eslint-config/next`   | Next.js storefront      | `eslint-config-next` (core web vitals + TypeScript), Prettier, house style |
-| `@topo-js/eslint-config/style`  | anything else           | house style only                                                           |
+| Export                          | Use it in               | Contents                                                                                                 |
+| ------------------------------- | ----------------------- | -------------------------------------------------------------------------------------------------------- |
+| `@topo-js/eslint-config/medusa` | backend, Medusa plugins | `@medusajs/eslint-plugin` recommended, `typescript-eslint` recommended (no `any`), Prettier, house style |
+| `@topo-js/eslint-config/next`   | Next.js storefront      | `eslint-config-next` (core web vitals + TypeScript), Prettier, house style                               |
+| `@topo-js/eslint-config/style`  | anything else           | house style only                                                                                         |
 
 House style (`style.mjs`): `curly`, no invisible characters, blank lines around multiline
 statements and type declarations, one import block in order, simpler-form rewrites

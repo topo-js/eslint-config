@@ -28,5 +28,16 @@ for (const name of configs) {
     `${name}: expected kebab-case file names, got ${rules}`,
   );
 
+  // `medusa` and `next` lint TypeScript and must both reject `any`.
+  if (name !== "style") {
+    const [anyFile] = await eslint.lintFiles(["test/fixtures/explicit-any.ts"]);
+
+    assert.deepEqual(
+      anyFile.messages.map((m) => m.ruleId),
+      ["@typescript-eslint/no-explicit-any"],
+      `${name}: explicit-any.ts should only fail no-explicit-any`,
+    );
+  }
+
   console.log(`ok ${name}`);
 }

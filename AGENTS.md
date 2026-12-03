@@ -4,9 +4,9 @@
 
 ## Commands
 
-| Command    | What                                                                                                                                                                  |
-| ---------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `npm test` | `test/smoke.mjs`: loads `medusa`, `next` and `style` and lints `test/fixtures` (the kebab-case file must pass, `BadFile.ts` must fail `curly` and the file-name rule) |
+| Command    | What                                                                                                                                                                                                                                        |
+| ---------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm test` | `test/smoke.mjs`: loads `medusa`, `next` and `style` and lints `test/fixtures` (the kebab-case file must pass, `BadFile.ts` must fail `curly` and the file-name rule, `explicit-any.ts` must fail `no-explicit-any` in `medusa` and `next`) |
 
 ## Directory Structure
 

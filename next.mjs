@@ -23,6 +23,7 @@ export default [
           caughtErrorsIgnorePattern: "^_",
         },
       ],
+      "@next/next/no-html-link-for-pages": "off",
     },
   },
   ...style,
